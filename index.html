@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>LAST STAND</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loading">LAST STAND<br><small>Loading world...</small></div>
+
+  <div id="game-ui">
+    <div class="topbar">
+      <div class="logo">LAST STAND</div>
+      <div class="status">SURVIVOR <span>● ONLINE</span></div>
+    </div>
+
+    <div class="stats">
+      <div>HEALTH <span id="health">100</span></div>
+      <div>STAMINA <span id="stamina">100</span></div>
+    </div>
+
+    <div class="crosshair">+</div>
+    <div id="message">WELCOME TO THE LAST STAND</div>
+
+    <div id="controls">
+      <div id="joystick"><div id="stick"></div></div>
+      <button id="jump">JUMP</button>
+    </div>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
